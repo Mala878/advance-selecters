@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: black;
+            color: white;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        h1{
+            color: lightblue;
+        }
+        a{
+            color: gray;
+            text-decoration: none;
+        }
+        a:hover{
+            color: orange;
+        }
+        ul li:hover{
+            color: yellow;
+        }
+        ul li:nth-child(3){
+            background-color: red;
+        }
+        p:not(:first-of-type){
+            text-decoration: underline;
+        }
+        ul li::before{
+            content: "⭐";
+        }
+        a::after{
+            content:"✍";
+        }
+        p::first-letter{
+            font-size: 200%;
+            color: orange;
+        }
+    </style>
+</head>
+<body>
+    <h1>welcome to space explrers club</h1>
+    <ul>
+        <li>moon mission</li>
+        <li>mars rover</li>
+        <li>international space station</li>
+        <li>telescope and stars</li>
+        <li>blackhole mysteries</li>
+    </ul>
+    <p>Space exploration has always captivated human imagination.Its a journey to unknown</p>
+    <p>From the mooon to the distant galaxies we continue to explore the vastness of space</p>
+    <a href="#">join our mission</a>
+    <a href="#">latest space newws</a>
+    <a href="#">carryof the universe</a>
+</body>
+</html>
